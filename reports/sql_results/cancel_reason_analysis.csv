@@ -1,0 +1,6 @@
+cancellation_reason,cancelled_orders,reason_share,avg_order_original_amount,cancelled_original_amount,avg_discount_amount
+user_change_mind,1240,0.3924,65.18,80825.21,0.0
+delivery_too_slow,790,0.25,65.38,51647.85,0.0
+payment_timeout,479,0.1516,64.25,30775.65,0.0
+merchant_sold_out,458,0.1449,62.11,28445.28,0.0
+other,193,0.0611,60.17,11612.89,0.0

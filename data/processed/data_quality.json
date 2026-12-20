@@ -1,0 +1,423 @@
+{
+  "total_checks": 83,
+  "passed": 83,
+  "failed": 0,
+  "status": "PASS",
+  "checks": [
+    {
+      "check": "users: required columns",
+      "status": "PASS",
+      "detail": "missing=[]"
+    },
+    {
+      "check": "users: unique primary key user_id",
+      "status": "PASS",
+      "detail": "duplicates=0"
+    },
+    {
+      "check": "users: no unexpected nulls",
+      "status": "PASS",
+      "detail": "unexpected={}"
+    },
+    {
+      "check": "merchants: required columns",
+      "status": "PASS",
+      "detail": "missing=[]"
+    },
+    {
+      "check": "merchants: unique primary key merchant_id",
+      "status": "PASS",
+      "detail": "duplicates=0"
+    },
+    {
+      "check": "merchants: no unexpected nulls",
+      "status": "PASS",
+      "detail": "unexpected={}"
+    },
+    {
+      "check": "products: required columns",
+      "status": "PASS",
+      "detail": "missing=[]"
+    },
+    {
+      "check": "products: unique primary key product_id",
+      "status": "PASS",
+      "detail": "duplicates=0"
+    },
+    {
+      "check": "products: no unexpected nulls",
+      "status": "PASS",
+      "detail": "unexpected={}"
+    },
+    {
+      "check": "orders: required columns",
+      "status": "PASS",
+      "detail": "missing=[]"
+    },
+    {
+      "check": "orders: unique primary key order_id",
+      "status": "PASS",
+      "detail": "duplicates=0"
+    },
+    {
+      "check": "orders: no unexpected nulls",
+      "status": "PASS",
+      "detail": "unexpected={}"
+    },
+    {
+      "check": "order_items: required columns",
+      "status": "PASS",
+      "detail": "missing=[]"
+    },
+    {
+      "check": "order_items: unique primary key order_item_id",
+      "status": "PASS",
+      "detail": "duplicates=0"
+    },
+    {
+      "check": "order_items: no unexpected nulls",
+      "status": "PASS",
+      "detail": "unexpected={}"
+    },
+    {
+      "check": "delivery: required columns",
+      "status": "PASS",
+      "detail": "missing=[]"
+    },
+    {
+      "check": "delivery: unique primary key delivery_id",
+      "status": "PASS",
+      "detail": "duplicates=0"
+    },
+    {
+      "check": "delivery: no unexpected nulls",
+      "status": "PASS",
+      "detail": "unexpected={}"
+    },
+    {
+      "check": "marketing_campaigns: required columns",
+      "status": "PASS",
+      "detail": "missing=[]"
+    },
+    {
+      "check": "marketing_campaigns: unique primary key campaign_id",
+      "status": "PASS",
+      "detail": "duplicates=0"
+    },
+    {
+      "check": "marketing_campaigns: no unexpected nulls",
+      "status": "PASS",
+      "detail": "unexpected={}"
+    },
+    {
+      "check": "experiments: required columns",
+      "status": "PASS",
+      "detail": "missing=[]"
+    },
+    {
+      "check": "experiments: unique primary key experiment_id",
+      "status": "PASS",
+      "detail": "duplicates=0"
+    },
+    {
+      "check": "experiments: no unexpected nulls",
+      "status": "PASS",
+      "detail": "unexpected={}"
+    },
+    {
+      "check": "experiment_assignments: required columns",
+      "status": "PASS",
+      "detail": "missing=[]"
+    },
+    {
+      "check": "experiment_assignments: no unexpected nulls",
+      "status": "PASS",
+      "detail": "unexpected={}"
+    },
+    {
+      "check": "scale: at least 10,000 users",
+      "status": "PASS",
+      "detail": "rows=12000"
+    },
+    {
+      "check": "scale: at least 200 merchants",
+      "status": "PASS",
+      "detail": "rows=240"
+    },
+    {
+      "check": "scale: at least 1,000 products",
+      "status": "PASS",
+      "detail": "rows=1200"
+    },
+    {
+      "check": "scale: at least 50,000 orders",
+      "status": "PASS",
+      "detail": "rows=54688"
+    },
+    {
+      "check": "scale: at least 100,000 order items",
+      "status": "PASS",
+      "detail": "rows=103625"
+    },
+    {
+      "check": "scale: at least 6 months of orders",
+      "status": "PASS",
+      "detail": "2025-01-01 .. 2025-06-30"
+    },
+    {
+      "check": "users: valid city",
+      "status": "PASS",
+      "detail": "invalid=0"
+    },
+    {
+      "check": "merchants: valid category",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "merchants: rating in [0, 5]",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "products: unit price > 0",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "orders: valid status",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "orders: FK user exists",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "orders: FK merchant exists",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "orders: FK campaign exists when present",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "products: FK merchant exists",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "order_items: FK order exists",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "order_items: FK product exists",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "delivery: FK order exists",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "experiment_assignments: FK user exists",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "experiment_assignments: FK experiment exists",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "order_items: product belongs to order's merchant",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "orders: every created order has at least one item",
+      "status": "PASS",
+      "detail": "orphan=0"
+    },
+    {
+      "check": "dates: signup within simulation window",
+      "status": "PASS",
+      "detail": "2025-01-01 00:00:00..2025-06-30 00:00:00"
+    },
+    {
+      "check": "dates: order_date within simulation window",
+      "status": "PASS",
+      "detail": "2025-01-01 00:00:00..2025-06-30 00:00:00"
+    },
+    {
+      "check": "dates: order_time date equals order_date",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "dates: no order before user signup",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "cancelled: valid reason present",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "non-cancelled: cancellation_reason is null",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "cancelled: no campaign / discounts / payment / refund",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "paid: positive paid_amount",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "campaign_id present iff platform subsidy > 0",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "money: all ledger amounts non-negative & finite",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "money: discount = sum of three discount components",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "money: payable = original - discount for paid orders",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "money: cancelled payable = original (unpaid quotation)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "money: paid_amount = payable for paid orders",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "money: cancelled paid_amount = 0",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "money: refund_amount = paid_amount for refunded orders",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "money: completed orders have zero refund",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "money: net_paid = paid_amount - refund_amount",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "money: paid_amount <= original_amount",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "money: order original_amount = SUM(line_amount), no join fan-out",
+      "status": "PASS",
+      "detail": "max_abs_diff=0.0000"
+    },
+    {
+      "check": "order_items: quantity/price/line amount valid",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "order_items: product unit_price matches order line unit_price",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "delivery: exactly one record per paid order",
+      "status": "PASS",
+      "detail": "delivery=51528 paid=51528 only_paid=0 missing=0"
+    },
+    {
+      "check": "delivery: no delivery row for cancelled orders",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "delivery: positive distance and realistic duration",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "delivery: has late and on-time orders",
+      "status": "PASS",
+      "detail": "not all on-time"
+    },
+    {
+      "check": "experiment: one experiment record with expected id",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "experiment: each user assigned at most once",
+      "status": "PASS",
+      "detail": "assigned=4976"
+    },
+    {
+      "check": "experiment: only treatment/control groups",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "experiment: 1:1 balance within +/-1%",
+      "status": "PASS",
+      "detail": "{'treatment': 2489, 'control': 2487}"
+    },
+    {
+      "check": "experiment: assigned users registered by cutoff",
+      "status": "PASS",
+      "detail": "2025-04-30"
+    },
+    {
+      "check": "experiment: assigned users were active buyers in lookback window",
+      "status": "PASS",
+      "detail": "assigned_active=4976 assigned=4976"
+    },
+    {
+      "check": "experiment: subsidy only for treated users inside experiment window",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "experiment: control users never receive experiment subsidy",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "experiment: treatment orders in-window get coupon when spend >= 20",
+      "status": "PASS",
+      "detail": "checked against post-platform-discount spend"
+    }
+  ]
+}

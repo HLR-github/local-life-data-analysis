@@ -1,0 +1,698 @@
+{
+  "platform_kpi": {
+    "module": "business_overview",
+    "rows": 1,
+    "columns": [
+      "total_orders",
+      "paid_orders",
+      "completed_orders",
+      "refunded_orders",
+      "cancelled_orders",
+      "gmv",
+      "paid_amount",
+      "net_paid_amount",
+      "refund_amount",
+      "total_discount",
+      "aov",
+      "arppu",
+      "cancel_rate",
+      "refund_rate",
+      "avg_paid_orders_per_active_merchant",
+      "paying_users",
+      "active_merchants"
+    ]
+  },
+  "daily_trend": {
+    "module": "business_overview",
+    "rows": 181,
+    "columns": [
+      "order_date",
+      "total_orders",
+      "paid_orders",
+      "cancelled_orders",
+      "gmv",
+      "paid_amount",
+      "net_paid_amount",
+      "aov",
+      "cancel_rate",
+      "active_buyers",
+      "cumulative_gmv",
+      "gmv_7d_ma"
+    ]
+  },
+  "weekly_trend": {
+    "module": "business_overview",
+    "rows": 27,
+    "columns": [
+      "week_start",
+      "paid_orders",
+      "total_orders",
+      "cancelled_orders",
+      "active_buyers",
+      "gmv",
+      "paid_amount",
+      "aov",
+      "cancel_rate",
+      "gmv_wow_abs",
+      "gmv_wow_rate"
+    ]
+  },
+  "monthly_trend": {
+    "module": "business_overview",
+    "rows": 6,
+    "columns": [
+      "month_start",
+      "paid_orders",
+      "total_orders",
+      "cancelled_orders",
+      "active_buyers",
+      "gmv",
+      "paid_amount",
+      "net_paid_amount",
+      "aov",
+      "cancel_rate",
+      "gmv_mom_abs",
+      "gmv_mom_rate"
+    ]
+  },
+  "order_status_mix": {
+    "module": "business_overview",
+    "rows": 3,
+    "columns": [
+      "status",
+      "orders",
+      "order_share",
+      "original_amount",
+      "paid_amount",
+      "refund_amount"
+    ]
+  },
+  "city_overview": {
+    "module": "business_overview",
+    "rows": 8,
+    "columns": [
+      "city",
+      "total_orders",
+      "paid_orders",
+      "cancelled_orders",
+      "active_merchants",
+      "gmv",
+      "paid_amount",
+      "aov",
+      "cancel_rate"
+    ]
+  },
+  "category_overview": {
+    "module": "business_overview",
+    "rows": 6,
+    "columns": [
+      "category",
+      "merchants",
+      "total_orders",
+      "paid_orders",
+      "gmv",
+      "paid_amount",
+      "aov",
+      "cancel_rate"
+    ]
+  },
+  "monthly_acquisition": {
+    "module": "user_analysis",
+    "rows": 6,
+    "columns": [
+      "month_start",
+      "new_users",
+      "organic_users",
+      "referral_users",
+      "search_ads_users",
+      "social_ads_users",
+      "user_share"
+    ]
+  },
+  "monthly_active_users": {
+    "module": "user_analysis",
+    "rows": 6,
+    "columns": [
+      "month_start",
+      "active_buyers",
+      "new_buyers",
+      "paid_orders",
+      "orders_per_buyer",
+      "gmv",
+      "paid_amount",
+      "aov",
+      "new_buyer_share"
+    ]
+  },
+  "cohort_retention": {
+    "module": "user_analysis",
+    "rows": 21,
+    "columns": [
+      "cohort_month",
+      "activity_month",
+      "month_index",
+      "cohort_size",
+      "retained_users",
+      "retention_rate"
+    ]
+  },
+  "repurchase_summary": {
+    "module": "user_analysis",
+    "rows": 1,
+    "columns": [
+      "paying_users",
+      "repeat_buyers",
+      "repurchase_rate",
+      "avg_paid_orders_per_buyer",
+      "avg_paid_amount_per_buyer",
+      "repeat_buyer_avg_paid_amount",
+      "total_paid_amount",
+      "repeat_buyer_paid_share"
+    ]
+  },
+  "repurchase_by_channel": {
+    "module": "user_analysis",
+    "rows": 4,
+    "columns": [
+      "acquisition_channel",
+      "paying_users",
+      "repeat_buyers",
+      "repurchase_rate",
+      "avg_paid_orders_per_buyer",
+      "paid_amount",
+      "aov"
+    ]
+  },
+  "rfm_scores": {
+    "module": "user_analysis",
+    "rows": 10102,
+    "columns": [
+      "user_id",
+      "city",
+      "age_group",
+      "income_band",
+      "acquisition_channel",
+      "r_score",
+      "f_score",
+      "m_score",
+      "rfm_total",
+      "value_segment",
+      "paid_orders",
+      "paid_amount",
+      "last_paid_date",
+      "recency_days"
+    ]
+  },
+  "rfm_segment_summary": {
+    "module": "user_analysis",
+    "rows": 4,
+    "columns": [
+      "value_segment",
+      "users",
+      "user_share",
+      "avg_paid_orders",
+      "avg_paid_amount",
+      "avg_r_score",
+      "avg_f_score",
+      "avg_m_score",
+      "paid_amount",
+      "paid_amount_share"
+    ]
+  },
+  "user_lifecycle_summary": {
+    "module": "user_analysis",
+    "rows": 4,
+    "columns": [
+      "lifecycle_stage",
+      "users",
+      "user_share",
+      "avg_paid_orders",
+      "avg_paid_amount",
+      "avg_recency_days",
+      "paid_amount",
+      "paid_amount_share"
+    ]
+  },
+  "top_high_value_users": {
+    "module": "user_analysis",
+    "rows": 100,
+    "columns": [
+      "user_id",
+      "city",
+      "acquisition_channel",
+      "paid_orders",
+      "paid_amount",
+      "last_paid_date",
+      "r_score",
+      "f_score",
+      "m_score",
+      "rfm_total"
+    ]
+  },
+  "merchant_ranking": {
+    "module": "merchant_analysis",
+    "rows": 240,
+    "columns": [
+      "merchant_id",
+      "merchant_name",
+      "city",
+      "category",
+      "rating",
+      "commission_rate",
+      "total_orders",
+      "paid_orders",
+      "cancelled_orders",
+      "refunded_orders",
+      "gmv",
+      "paid_amount",
+      "discount_amount",
+      "aov",
+      "cancel_rate",
+      "refund_rate",
+      "first_order_month",
+      "last_order_date",
+      "gmv_rank",
+      "paid_order_rank",
+      "gmv_dense_rank",
+      "gmv_share",
+      "performance_quartile"
+    ]
+  },
+  "merchant_overall_summary": {
+    "module": "merchant_analysis",
+    "rows": 1,
+    "columns": [
+      "active_merchants",
+      "total_orders",
+      "paid_orders",
+      "avg_orders_per_merchant",
+      "avg_paid_orders_per_merchant",
+      "median_paid_orders_per_merchant",
+      "max_paid_orders_one_merchant",
+      "min_paid_orders_one_merchant",
+      "gmv",
+      "paid_amount",
+      "avg_merchant_paid_amount",
+      "median_merchant_paid_amount",
+      "platform_cancel_rate",
+      "avg_merchant_cancel_rate"
+    ]
+  },
+  "merchant_tier_summary": {
+    "module": "merchant_analysis",
+    "rows": 4,
+    "columns": [
+      "tier_order",
+      "performance_tier",
+      "merchants",
+      "merchant_share",
+      "total_orders",
+      "paid_orders",
+      "avg_paid_orders_per_merchant",
+      "avg_paid_amount_per_merchant",
+      "paid_amount",
+      "paid_amount_share",
+      "avg_merchant_aov",
+      "cancel_rate"
+    ]
+  },
+  "merchant_city_profile": {
+    "module": "merchant_analysis",
+    "rows": 8,
+    "columns": [
+      "city",
+      "merchants",
+      "total_orders",
+      "paid_orders",
+      "paid_amount",
+      "aov",
+      "avg_paid_orders_per_merchant",
+      "cancel_rate",
+      "avg_merchant_aov"
+    ]
+  },
+  "merchant_pareto": {
+    "module": "merchant_analysis",
+    "rows": 240,
+    "columns": [
+      "gmv_rank",
+      "merchant_id",
+      "paid_amount",
+      "cumulative_paid_amount",
+      "cumulative_paid_share",
+      "merchant_percentile"
+    ]
+  },
+  "order_hour_distribution": {
+    "module": "delivery_analysis",
+    "rows": 16,
+    "columns": [
+      "order_hour",
+      "total_orders",
+      "paid_orders",
+      "cancelled_orders",
+      "gmv",
+      "paid_amount",
+      "aov",
+      "cancel_rate",
+      "paid_amount_share"
+    ]
+  },
+  "cancel_reason_analysis": {
+    "module": "delivery_analysis",
+    "rows": 5,
+    "columns": [
+      "cancellation_reason",
+      "cancelled_orders",
+      "reason_share",
+      "avg_order_original_amount",
+      "cancelled_original_amount",
+      "avg_discount_amount"
+    ]
+  },
+  "cancel_reason_by_category": {
+    "module": "delivery_analysis",
+    "rows": 30,
+    "columns": [
+      "category",
+      "cancellation_reason",
+      "cancelled_orders",
+      "share_within_category",
+      "cancelled_original_amount"
+    ]
+  },
+  "delivery_kpis": {
+    "module": "delivery_analysis",
+    "rows": 1,
+    "columns": [
+      "deliveries",
+      "avg_actual_minutes",
+      "avg_promised_minutes",
+      "avg_distance_km",
+      "median_actual_minutes",
+      "p90_actual_minutes",
+      "p95_actual_minutes",
+      "late_orders",
+      "late_rate",
+      "avg_delay_minutes_when_late",
+      "avg_delay_minutes_per_delivery"
+    ]
+  },
+  "delivery_by_hour": {
+    "module": "delivery_analysis",
+    "rows": 16,
+    "columns": [
+      "order_hour",
+      "deliveries",
+      "avg_actual_minutes",
+      "avg_promised_minutes",
+      "late_orders",
+      "late_rate",
+      "avg_delay_minutes_when_late"
+    ]
+  },
+  "delivery_by_city": {
+    "module": "delivery_analysis",
+    "rows": 8,
+    "columns": [
+      "city",
+      "deliveries",
+      "active_riders",
+      "merchants",
+      "avg_distance_km",
+      "avg_actual_minutes",
+      "avg_promised_minutes",
+      "late_orders",
+      "late_rate",
+      "avg_delay_minutes_when_late",
+      "p90_actual_minutes"
+    ]
+  },
+  "delivery_by_category": {
+    "module": "delivery_analysis",
+    "rows": 6,
+    "columns": [
+      "category",
+      "deliveries",
+      "avg_distance_km",
+      "avg_actual_minutes",
+      "late_orders",
+      "late_rate",
+      "avg_delay_minutes_when_late"
+    ]
+  },
+  "delivery_by_merchant": {
+    "module": "delivery_analysis",
+    "rows": 235,
+    "columns": [
+      "merchant_id",
+      "merchant_name",
+      "city",
+      "category",
+      "deliveries",
+      "avg_distance_km",
+      "avg_actual_minutes",
+      "avg_promised_minutes",
+      "late_orders",
+      "late_rate",
+      "late_rate_rank",
+      "late_rate_vs_avg"
+    ]
+  },
+  "delivery_by_distance_band": {
+    "module": "delivery_analysis",
+    "rows": 4,
+    "columns": [
+      "band_order",
+      "distance_band",
+      "deliveries",
+      "avg_actual_minutes",
+      "avg_promised_minutes",
+      "late_orders",
+      "late_rate",
+      "avg_delay_minutes_when_late"
+    ]
+  },
+  "delivery_by_status": {
+    "module": "delivery_analysis",
+    "rows": 2,
+    "columns": [
+      "status",
+      "deliveries",
+      "avg_actual_minutes",
+      "late_orders",
+      "late_rate",
+      "avg_delay_minutes_when_late"
+    ]
+  },
+  "delivery_anomalies": {
+    "module": "delivery_analysis",
+    "rows": 621,
+    "columns": [
+      "order_id",
+      "order_date",
+      "order_hour",
+      "user_id",
+      "merchant_id",
+      "merchant_name",
+      "city",
+      "category",
+      "status",
+      "delivery_id",
+      "rider_id",
+      "distance_km",
+      "promised_minutes",
+      "actual_minutes",
+      "delay_minutes",
+      "anomaly_type",
+      "follow_up_priority"
+    ]
+  },
+  "delivery_anomaly_summary": {
+    "module": "delivery_analysis",
+    "rows": 3,
+    "columns": [
+      "anomaly_type",
+      "orders",
+      "share_of_deliveries",
+      "avg_actual_minutes",
+      "avg_delay_minutes"
+    ]
+  },
+  "campaign_summary": {
+    "module": "marketing_analysis",
+    "rows": 4,
+    "columns": [
+      "campaign_id",
+      "campaign_name",
+      "campaign_type",
+      "target_segment",
+      "start_date",
+      "end_date",
+      "channel",
+      "discount_type",
+      "discount_value",
+      "min_spend",
+      "max_discount",
+      "budget_amount",
+      "participating_users",
+      "total_orders",
+      "paid_orders",
+      "cancelled_orders",
+      "gmv",
+      "paid_amount",
+      "net_paid_amount",
+      "total_discount",
+      "platform_subsidy",
+      "aov",
+      "paid_amount_per_participant",
+      "discount_rate",
+      "budget_utilization",
+      "gmv_per_subsidy_yuan"
+    ]
+  },
+  "campaign_participant_structure": {
+    "module": "marketing_analysis",
+    "rows": 4,
+    "columns": [
+      "campaign_id",
+      "campaign_name",
+      "target_segment",
+      "participating_users",
+      "first_time_buyers",
+      "existing_buyers",
+      "new_buyer_share",
+      "avg_campaign_orders_per_user",
+      "avg_campaign_paid_amount_per_user"
+    ]
+  },
+  "campaign_window_comparison": {
+    "module": "marketing_analysis",
+    "rows": 12,
+    "columns": [
+      "campaign_id",
+      "campaign_name",
+      "period_order",
+      "period",
+      "window_start",
+      "window_end",
+      "observed_days",
+      "active_buyers",
+      "paid_orders",
+      "gmv",
+      "paid_amount",
+      "discount_amount",
+      "platform_subsidy",
+      "aov",
+      "paid_per_active_buyer",
+      "paid_orders_per_day",
+      "paid_amount_per_day"
+    ]
+  },
+  "discount_source_summary": {
+    "module": "marketing_analysis",
+    "rows": 4,
+    "columns": [
+      "discount_source",
+      "paid_orders",
+      "buyers",
+      "gmv",
+      "paid_amount",
+      "discount_amount",
+      "avg_original_amount",
+      "avg_discount_amount",
+      "aov",
+      "discount_rate"
+    ]
+  },
+  "discount_by_order_value_band": {
+    "module": "marketing_analysis",
+    "rows": 4,
+    "columns": [
+      "band_order",
+      "order_value_band",
+      "paid_orders",
+      "gmv",
+      "paid_amount",
+      "discount_amount",
+      "avg_original_amount",
+      "avg_discount_amount",
+      "aov",
+      "avg_discount_rate",
+      "weighted_discount_rate"
+    ]
+  },
+  "discount_order_correlation": {
+    "module": "marketing_analysis",
+    "rows": 1,
+    "columns": [
+      "paid_orders",
+      "discounted_orders",
+      "discounted_order_share",
+      "avg_discount_amount",
+      "avg_discount_amount_when_discounted",
+      "avg_original_amount",
+      "avg_effective_discount_rate_when_discounted",
+      "corr_discount_vs_original_amount",
+      "corr_discount_rate_vs_original_amount"
+    ]
+  },
+  "experiment_overview": {
+    "module": "marketing_analysis",
+    "rows": 2,
+    "columns": [
+      "group_name",
+      "invited_users",
+      "converted_users",
+      "conversion_rate",
+      "paid_orders",
+      "gmv",
+      "paid_amount",
+      "net_paid_amount",
+      "experiment_subsidy",
+      "platform_subsidy",
+      "commission_revenue",
+      "variable_service_cost",
+      "payment_fee",
+      "contribution_profit",
+      "aov",
+      "arpu_paid_amount",
+      "avg_paid_orders_per_invited_user",
+      "avg_paid_orders_per_converted_user",
+      "avg_paid_amount_per_converted_user",
+      "subsidy_per_invited_user",
+      "paid_to_net_paid_ratio"
+    ]
+  },
+  "experiment_by_stratum": {
+    "module": "marketing_analysis",
+    "rows": 16,
+    "columns": [
+      "stratum",
+      "group_name",
+      "invited_users",
+      "converted_users",
+      "conversion_rate",
+      "paid_amount",
+      "experiment_subsidy"
+    ]
+  },
+  "experiment_daily": {
+    "module": "marketing_analysis",
+    "rows": 56,
+    "columns": [
+      "order_date",
+      "group_name",
+      "paid_orders",
+      "active_buyers",
+      "gmv",
+      "paid_amount",
+      "net_paid_amount",
+      "experiment_subsidy",
+      "commission_revenue",
+      "variable_service_cost",
+      "payment_fee",
+      "contribution_profit"
+    ]
+  }
+}

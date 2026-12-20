@@ -1,0 +1,2 @@
+deliveries,avg_actual_minutes,avg_promised_minutes,avg_distance_km,median_actual_minutes,p90_actual_minutes,p95_actual_minutes,late_orders,late_rate,avg_delay_minutes_when_late,avg_delay_minutes_per_delivery
+51528,33.68,37.92,2.15,34.0,43.0,46.0,11812.0,0.2292,4.2,0.96

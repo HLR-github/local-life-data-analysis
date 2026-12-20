@@ -1,0 +1,5 @@
+campaign_id,campaign_name,campaign_type,target_segment,start_date,end_date,channel,discount_type,discount_value,min_spend,max_discount,budget_amount,participating_users,total_orders,paid_orders,cancelled_orders,gmv,paid_amount,net_paid_amount,total_discount,platform_subsidy,aov,paid_amount_per_participant,discount_rate,budget_utilization,gmv_per_subsidy_yuan
+C001,开年焕新周,seasonal,all_users,2025-01-08,2025-01-21,in_app_banner,percentage,0.1,25.0,5.0,30000.0,164,222,222,0,15400.87,13263.61,13010.2,2137.26,1024.26,59.75,80.88,0.1388,0.0341,15.04
+C002,新客首单礼,new_user_acquisition,new_users,2025-03-03,2025-03-16,push,fixed,6.0,22.0,6.0,30000.0,584,840,840,0,57866.87,48749.87,48096.64,9117.0,5040.0,58.04,83.48,0.1576,0.168,11.48
+C003,老友回馈周,retention,repeat_users,2025-04-07,2025-04-20,push,percentage,0.12,30.0,6.0,35000.0,1556,2351,2351,0,173880.49,147814.73,145772.3,26065.76,13294.76,62.87,95.0,0.1499,0.3799,13.08
+C004,初夏新客礼,new_user_acquisition,new_users,2025-06-12,2025-06-25,social_ads,fixed,5.0,25.0,5.0,25000.0,1363,1982,1982,0,141447.46,121430.46,119544.3,20017.0,9910.0,61.27,89.09,0.1415,0.3964,14.27

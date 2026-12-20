@@ -1,0 +1,2 @@
+active_merchants,total_orders,paid_orders,avg_orders_per_merchant,avg_paid_orders_per_merchant,median_paid_orders_per_merchant,max_paid_orders_one_merchant,min_paid_orders_one_merchant,gmv,paid_amount,avg_merchant_paid_amount,median_merchant_paid_amount,platform_cancel_rate,avg_merchant_cancel_rate
+240,54688.0,51528.0,227.87,214.7,183.0,1028,26,3372008.84,3072197.26,12800.82,9279.73,0.0578,0.0606

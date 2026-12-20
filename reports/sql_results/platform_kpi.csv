@@ -1,0 +1,2 @@
+total_orders,paid_orders,completed_orders,refunded_orders,cancelled_orders,gmv,paid_amount,net_paid_amount,refund_amount,total_discount,aov,arppu,cancel_rate,refund_rate,avg_paid_orders_per_active_merchant,paying_users,active_merchants
+54688,51528,50915,613,3160,3372008.84,3072197.26,3035361.07,36836.19,299811.58,59.62,304.12,0.0578,0.0119,214.7,10102,240

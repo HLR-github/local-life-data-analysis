@@ -1,0 +1,21 @@
+{
+  "srm": {
+    "chi2": 0.0008038585209003215,
+    "p_value": 0.9773810891322209,
+    "counts": {
+      "control": 2487,
+      "treatment": 2489
+    },
+    "note": "1:1 随机分组比例卡方检验；p>=0.05 未发现样本比例失衡"
+  },
+  "power": {
+    "alpha": 0.05,
+    "target_power": 0.8,
+    "control_conversion": 0.7925211097708083,
+    "n_per_arm": 2488,
+    "approx_mde_at_80pct_power": 0.032209651419093335,
+    "approx_mde_percentage_points": 3.2209651419093337,
+    "approx_required_n_per_arm_for_3pp_mde": 2710.0,
+    "note": "基于控制组转化率、双侧 alpha=0.05、power=80% 的正态近似；未做多重比较设计功效校正。"
+  }
+}

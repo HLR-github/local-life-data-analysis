@@ -1,0 +1,3 @@
+status,deliveries,avg_actual_minutes,late_orders,late_rate,avg_delay_minutes_when_late
+refunded,613,36.2,243.0,0.3964,4.7
+completed,50915,33.7,11569.0,0.2272,4.2

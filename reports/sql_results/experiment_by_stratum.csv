@@ -1,0 +1,17 @@
+stratum,group_name,invited_users,converted_users,conversion_rate,paid_amount,experiment_subsidy
+Beijing,control,506,408,0.8063,59894.14,0.0
+Beijing,treatment,505,427,0.8455,63302.75,7733.87
+Chengdu,control,283,227,0.8021,37773.09,0.0
+Chengdu,treatment,284,241,0.8486,38989.29,4194.6
+Hangzhou,control,304,227,0.7467,31313.46,0.0
+Hangzhou,treatment,303,249,0.8218,36863.57,4217.76
+Nanjing,control,199,165,0.8291,25541.85,0.0
+Nanjing,treatment,200,177,0.885,25180.4,3126.8
+Shanghai,control,561,450,0.8021,62124.84,0.0
+Shanghai,treatment,562,478,0.8505,67625.5,7955.81
+Shenzhen,control,212,165,0.7783,20978.87,0.0
+Shenzhen,treatment,213,186,0.8732,25370.72,3194.71
+Wuhan,control,249,189,0.759,26774.48,0.0
+Wuhan,treatment,248,212,0.8548,28870.13,3729.65
+Xian,control,173,140,0.8092,16796.29,0.0
+Xian,treatment,174,149,0.8563,18716.1,2560.36

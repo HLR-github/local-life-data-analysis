@@ -1,0 +1,4 @@
+status,orders,order_share,original_amount,paid_amount,refund_amount
+completed,50915,0.931,3331493.94,3035361.07,0.0
+cancelled,3160,0.0578,203306.88,0.0,0.0
+refunded,613,0.0112,40514.9,36836.19,36836.19

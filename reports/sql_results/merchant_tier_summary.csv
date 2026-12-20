@@ -1,0 +1,5 @@
+tier_order,performance_tier,merchants,merchant_share,total_orders,paid_orders,avg_paid_orders_per_merchant,avg_paid_amount_per_merchant,paid_amount,paid_amount_share,avg_merchant_aov,cancel_rate
+1,T1 头部领跑,60,0.25,24382.0,23080.0,384.67,27807.77,1668466.37,0.5431,74.48,0.0534
+2,T2 成长主力,60,0.25,14799.0,13911.0,231.85,12512.05,750723.15,0.2444,56.35,0.06
+3,T3 平稳经营,60,0.25,9703.0,9115.0,151.92,7195.44,431726.41,0.1405,48.7,0.0606
+4,T4 尾部待提升,60,0.25,5804.0,5422.0,90.37,3688.02,221281.33,0.072,41.28,0.0658

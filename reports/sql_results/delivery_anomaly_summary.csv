@@ -1,0 +1,4 @@
+anomaly_type,orders,share_of_deliveries,avg_actual_minutes,avg_delay_minutes
+已退款,370,0.0072,31.8,-6.3
+退款且超时,243,0.0047,43.0,4.7
+严重超时,8,0.0002,54.3,19.3

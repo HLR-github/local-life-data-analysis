@@ -1,0 +1,5 @@
+campaign_id,campaign_name,target_segment,participating_users,first_time_buyers,existing_buyers,new_buyer_share,avg_campaign_orders_per_user,avg_campaign_paid_amount_per_user
+C001,开年焕新周,all_users,164,147,17,0.8963,1.35,80.88
+C002,新客首单礼,new_users,584,456,128,0.7808,1.44,83.48
+C003,老友回馈周,repeat_users,1556,0,1556,0.0,1.51,95.0
+C004,初夏新客礼,new_users,1363,1041,322,0.7638,1.45,89.09

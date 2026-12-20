@@ -1,0 +1,31 @@
+# Virtual environments and local tooling
+.venv/
+.cache/
+.playwright-browsers/
+.tmp/
+.pytest_cache/
+**/__pycache__/
+*.py[cod]
+pytest-cache-files-*/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Secrets and machine-specific settings
+.streamlit/secrets.toml
+.env
+
+# Generated datasets: recreate with scripts/run_pipeline.py
+data/raw/*.csv
+data/raw/_generation_manifest.json
+data/processed/*.csv
+data/local_life.duckdb
+data/local_life.duckdb.wal
+data/database_manifest.json
+reports/sql_results/rfm_scores.csv
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
